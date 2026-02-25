@@ -113,7 +113,7 @@ pip install matplotlib seaborn pandas
 
 1. **Clone** repositori ini:
    ```bash
-   git clone <url-repositori>
+   git clone https://github.com/Fahmi1945/visualisasi-data-science
    ```
 2. **Install** library yang diperlukan:
    ```bash
